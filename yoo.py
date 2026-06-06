@@ -1,3 +1,5 @@
+
+
 #playlist for a music app
 playlist = ("Kendrick", "SZA", "Tyla", "Frank Ocean", "Solange")
 
